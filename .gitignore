@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+data/*.sqlite
+data/*.sqlite-*
+tsconfig.tsbuildinfo
+.DS_Store
+.env*
+!.env.example
